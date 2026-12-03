@@ -1494,6 +1494,7 @@ local MOUNT_INFO = {
 		[1314715] = 283363, -- Loa-Blessed Wayfarer
 		[1313788] = 282414, -- Sporebearer Fungal Strider
 		[1250285] = 250105, -- Whaletested Crest-Horn
+		[1323203] = 287513, -- Markeet of the Infinite
 		-- [449416] = 223570, -- Ebonhide Ramolith
 		-- [1217340] = 235554, -- Midnight Darkmoon Charger
 		-- [1218014] = 235659, -- Midnight Butterfly

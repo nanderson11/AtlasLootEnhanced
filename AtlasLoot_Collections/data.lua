@@ -1522,6 +1522,7 @@ data["MOUNTS"]             = {
 				{ 402, 283363, "mount", [ACH_EXTRA_ITTYPE] = 63715 },           -- Loa-Blessed Wayfarer
 				{ 403, 282414, "mount", [PRICE_EXTRA_ITTYPE] = "money:50000000000" }, -- Sporebearer Fungal Strider
 				{ 404, 250105, "mount", [PRICE_EXTRA_ITTYPE] = "tender:500" },  -- Whaletested Crest-Horn
+				{ 405, 287513, "mount", [ACH_EXTRA_ITTYPE] = 64207 },           -- Markeet of the Infinite
 			},
 			[HORDE_DIFF] = {
 				GetItemsFromDiff = ALLIANCE_DIFF,
