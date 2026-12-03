@@ -1,5 +1,9 @@
 ﻿# Changelog
 
+## 9.23.4 -
+### Changed
+- Updated TOC to 12.1.7
+
 ## 9.23.3 - November 1, 2026
 ### Added
 - Added Shadowlands toys to Collections
