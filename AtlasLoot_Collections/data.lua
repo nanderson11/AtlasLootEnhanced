@@ -1518,9 +1518,10 @@ data["MOUNTS"]             = {
 				{ 328, 250928, "mount", [PRICE_EXTRA_ITTYPE] = "tender:500" },  -- Aubergine Warturkey
 				{ 329, 282648, "mount", [PRICE_EXTRA_ITTYPE] = "tender:500" },  -- Hot Motocross Bunmover 4400
 				{ 330, 282649, "mount", [PRICE_EXTRA_ITTYPE] = "tender:0" },    -- Hot Motocross Bunmover 4600
-				{ 401, 276926, "mount", [PRICE_EXTRA_ITTYPE] = "voidlightMarl:2500" }, -- Corrupted Swarmer
+				{ 401, 276926, "mount", [PRICE_EXTRA_ITTYPE] = "voidlightMarl:3500" }, -- Corrupted Swarmer
 				{ 402, 283363, "mount", [ACH_EXTRA_ITTYPE] = 63715 },           -- Loa-Blessed Wayfarer
 				{ 403, 282414, "mount", [PRICE_EXTRA_ITTYPE] = "money:50000000000" }, -- Sporebearer Fungal Strider
+				{ 404, 250105, "mount", [PRICE_EXTRA_ITTYPE] = "tender:500" },  -- Whaletested Crest-Horn
 			},
 			[HORDE_DIFF] = {
 				GetItemsFromDiff = ALLIANCE_DIFF,
@@ -7535,9 +7536,11 @@ data["COMPANIONS"]         = {
 				{ 321, 270248, "pet5035" },                                     -- Autumn Snapling
 				{ 322, 190609, "pet3254", [PRICE_EXTRA_ITTYPE] = "tender:350" }, -- Watcher of the Huntress
 				{ 323, 277282, "pet5115", [PRICE_EXTRA_ITTYPE] = "tender:350" }, -- Archmage's Familiar
-				{ 324, 274927, "pet5068", [PRICE_EXTRA_ITTYPE] = "voidlightMarl:1000" }, -- Aqir Wingreaver
-				{ 325, 274923, "pet5066", [PRICE_EXTRA_ITTYPE] = "voidlightMarl:1000" }, -- Aqir Scuttler
-				{ 326, 276927, "pet5100", [PRICE_EXTRA_ITTYPE] = "voidlightMarl:2000" }, -- Aqir Razorwing
+				{ 324, 274927, "pet5068", [PRICE_EXTRA_ITTYPE] = "voidlightMarl:1500" }, -- Aqir Wingreaver
+				{ 325, 274923, "pet5066", [PRICE_EXTRA_ITTYPE] = "voidlightMarl:1500" }, -- Aqir Scuttler
+				{ 326, 276927, "pet5100", [PRICE_EXTRA_ITTYPE] = "voidlightMarl:3000" }, -- Aqir Razorwing
+				{ 327, 252199, "pet4899", [PRICE_EXTRA_ITTYPE] = "tender:250" }, -- Festive Eve
+				{ 328, 229366, "pet4629", [PRICE_EXTRA_ITTYPE] = "tender:250" }, -- Brrrgl
 				-- { 103, 259337, "pet4929" },                                        -- Munchy
 				-- { 102, 260306, "pet4942" },                                        -- Distorted Memory
 				-- { 120, 262881, "pet4968" },                                        -- Lil' Staropod
@@ -7944,7 +7947,7 @@ data["TOYS"]               = {
 				{ 206, 281615 },                                                                     -- Shadeweaver's Hearthstone
 				{ 207, 281136,                           [QUEST_EXTRA_ITTYPE] = 95211 },             -- Hiveborne Hearthstone
 				{ 208, 280820 },                                                                     -- Loa-Blessed Victory
-				{ 209, 275039,                           [PRICE_EXTRA_ITTYPE] = "voidlightMarl:2500" }, -- Curse of the Aqir
+				{ 209, 275039,                           [PRICE_EXTRA_ITTYPE] = "voidlightMarl:3500" }, -- Curse of the Aqir
 				{ 210, 286643,                           [QUEST_EXTRA_ITTYPE] = 98836 },             -- Kinduru's Spiriting Quill
 				{ 211, 280825 },                                                                     -- Rite of Jan'alai's Flame
 				{ 212, 280821 },                                                                     -- Trail of Halazzi

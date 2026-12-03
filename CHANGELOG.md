@@ -1,8 +1,11 @@
 ﻿# Changelog
 
 ## 9.23.4 -
+### Added
+- Added December Trading Post items to Collections
 ### Changed
 - Updated TOC to 12.1.7
+- Updated prices on items from the Aqir Invasion vendor
 
 ## 9.23.3 - November 1, 2026
 ### Added

@@ -1493,6 +1493,7 @@ local MOUNT_INFO = {
 		[1301331] = 276926, -- Corrupted Swarmer
 		[1314715] = 283363, -- Loa-Blessed Wayfarer
 		[1313788] = 282414, -- Sporebearer Fungal Strider
+		[1250285] = 250105, -- Whaletested Crest-Horn
 		-- [449416] = 223570, -- Ebonhide Ramolith
 		-- [1217340] = 235554, -- Midnight Darkmoon Charger
 		-- [1218014] = 235659, -- Midnight Butterfly
