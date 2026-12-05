@@ -1523,6 +1523,16 @@ data["MOUNTS"]             = {
 				{ 403, 282414, "mount", [PRICE_EXTRA_ITTYPE] = "money:50000000000" }, -- Sporebearer Fungal Strider
 				{ 404, 250105, "mount", [PRICE_EXTRA_ITTYPE] = "tender:500" },  -- Whaletested Crest-Horn
 				{ 405, 287513, "mount", [ACH_EXTRA_ITTYPE] = 64207 },           -- Markeet of the Infinite
+				{ 406, 275255, "mount", [PRICE_EXTRA_ITTYPE] = "boundSilver:4000" }, -- Shadowbound Storybook
+				{ 407, 282272, "mount", [PRICE_EXTRA_ITTYPE] = "boundSilver:2000" }, -- Autumn Dream Jumper
+				{ 408, 282278, "mount", [PRICE_EXTRA_ITTYPE] = "boundSilver:2000" }, -- Shadowpaw Wood Watcher
+				{ 409, 235554, "mount", [PRICE_EXTRA_ITTYPE] = "boundSilver:3000" }, -- Lost Mare of the Maddening Faire
+				{ 410, 235659, "mount", [PRICE_EXTRA_ITTYPE] = "boundSilver:3000" }, -- Night Court Courier
+				{ 411, 238900, "mount", [PRICE_EXTRA_ITTYPE] = "boundSilver:2000" }, -- Enchanted Woodland Wanderer
+				{ 412, 243597, "mount", [PRICE_EXTRA_ITTYPE] = "boundSilver:3000" }, -- Faith-Cursed Courser
+				{ 413, 282271, "mount", [PRICE_EXTRA_ITTYPE] = "boundSilver:2000" }, -- Stone-Carved Crusher
+				{ 414, 268362, "mount", [PRICE_EXTRA_ITTYPE] = "boundSilver:2000" }, -- Ambermill Traveler's Rouncey
+				{ 415, 223284, "mount", [PRICE_EXTRA_ITTYPE] = "boundSilver:3000" }, -- The Watcher in the Waves
 			},
 			[HORDE_DIFF] = {
 				GetItemsFromDiff = ALLIANCE_DIFF,
@@ -7542,6 +7552,11 @@ data["COMPANIONS"]         = {
 				{ 326, 276927, "pet5100", [PRICE_EXTRA_ITTYPE] = "voidlightMarl:3000" }, -- Aqir Razorwing
 				{ 327, 252199, "pet4899", [PRICE_EXTRA_ITTYPE] = "tender:250" }, -- Festive Eve
 				{ 328, 229366, "pet4629", [PRICE_EXTRA_ITTYPE] = "tender:250" }, -- Brrrgl
+				{ 329, 284103, "pet5171", [PRICE_EXTRA_ITTYPE] = "boundSilver:2000" }, -- Zyg'ee
+				{ 330, 283378, "pet5169", [PRICE_EXTRA_ITTYPE] = "boundSilver:2000" }, -- Inquisitor's Messenger
+				{ 401, 283375, "pet5168", [PRICE_EXTRA_ITTYPE] = "boundSilver:2000" }, -- Slayer's Faithful Tracker
+				{ 402, 284094, "pet5170", [PRICE_EXTRA_ITTYPE] = "boundSilver:2000" }, -- Hex-Cursed Manifestation
+				{ 403, 277270, "pet5114", [PRICE_EXTRA_ITTYPE] = "boundSilver:2000" }, -- Bewitching Familiar
 				-- { 103, 259337, "pet4929" },                                        -- Munchy
 				-- { 102, 260306, "pet4942" },                                        -- Distorted Memory
 				-- { 120, 262881, "pet4968" },                                        -- Lil' Staropod
@@ -7833,12 +7848,72 @@ data["COMPANIONS"]         = {
 				-- { 30,  193620 }, -- Time-Lost Slyvern
 			}
 		},
-		--[[
 		{ -- Shadowlands
 			name = EXPANSION_NAME8,
 			[NORMAL_DIFF] = {
+				{ 1,   186449, "pet3117" },                            -- Amaranthine Stinger
+				{ 2,   180640, "pet2911" },                            -- Amber Glitterwing
+				{ 3,   180587, "pet2893" },                            -- Animated Tome
+				{ 4,   181268, "pet2958" },                            -- Backbone
+				{ 5,   183854, "pet3011", [PRICE_EXTRA_ITTYPE] = "PetCharm:250" }, -- Battie's Pendant
+				{ 6,   181315, "pet2965" },                            -- Bloodfeaster Spiderling
+				{ 7,   182606, "pet3013" },                            -- Bloodlouse Larva
+				{ 8,   180584, "pet2891" },                            -- Blushing Spiderling
+				{ 9,   181172, "pet2948" },                            -- Boneweave Hatchling
+				{ 10,  180585, "pet2897" },                            -- Bottled Up Rage
+				{ 11,  180815, "pet2931" },                            -- Brightscale Hatchling
+				{ 12,  181262, "pet2952" },                            -- Bubbling Pustule
+				{ 13,  180588, "pet2896" },                            -- Bucket of Primordial Sludge
+				{ 14,  183114, "pet3025" },                            -- Carpal
+				{ 15,  180643, "pet2908" },                            -- Chirpy Valeshrieker
+				{ 16,  186548, "pet3127" },                            -- Chompy
+				{ 17,  180642, "pet2909" },                            -- Cloudfeather Fledgling
+				{ 18,  184461, "pet2950" },                            -- Clutch
+				{ 19,  183407, "pet3037" },                            -- Contained Essence of Dread
+				{ 20,  186546, "pet3103" },                            -- Copperback Etherwyrm
+				{ 21,  181265, "pet2955" },                            -- Corpselouse Larva
+				{ 22,  181168, "pet2945" },                            -- Corpulent Bonetusk
+				{ 23,  180593, "pet2899", [PRICE_EXTRA_ITTYPE] = "PetCharm:250" }, -- Court Messenger Scroll
+				{ 24,  180602, "pet2903" },                            -- Crimson Dredwing Pup
+				{ 25,  183859, "pet2900" },                            -- Dal's Courier Badge
+				{ 26,  183409, "pet3039" },                            -- Decaying Mawrat
+				{ 27,  180869, "pet2940" },                            -- Devoured Wader
+				{ 28,  180629, "pet2922" },                            -- Devouring Animite
+				{ 29,  180645, "pet2905" },                            -- Dodger
+				{ 30,  182683, "pet2967", [QUEST_EXTRA_ITTYPE] = 61763 }, -- Dredger Butler's Contract
+				{ 101, 180639, "pet2912" },                            -- Dusty Sporeflutterer
+				{ 102, 186554, "pet3128" },                            -- Eye of Allseeing
+				{ 103, 181266, "pet2956" },                            -- Feasting Larva
+				{ 104, 180641, "pet2910", [PRICE_EXTRA_ITTYPE] = "PetCharm:250" }, -- Floofa
+				{ 105, 186557, "pet3114" },                            -- Fodder
+				{ 106, 181283, "pet2964" },                            -- Foulwing Buzzer
+				{ 107, 183192, "pet3032" },                            -- Frenzied Mawrat
+				{ 108, 182661, "pet3016", [PRICE_EXTRA_ITTYPE] = "PetCharm:250" }, -- Fun Guss
+				{ 109, 180638, "pet2913", [PRICE_EXTRA_ITTYPE] = "PetCharm:250" }, -- Fuzzy Shimmermoth
+				{ 110, 186549, "pet3130" },                            -- Gilded Darknight
+				{ 111, 180866, "pet2938" },                            -- Gilded Wader
+				{ 112, 180634, "pet2917", [PRICE_EXTRA_ITTYPE] = "PetCharm:250" }, -- Gloober, as G'huun
+				{ 113, 180812, "pet2925" },                            -- Golden Cloudfeather
+				{ 114, 180857, "pet2934", [PRICE_EXTRA_ITTYPE] = "PetCharm:250" }, -- Goldenpaw Kit
+				{ 115, 180630, "pet2921" },                            -- Gorm Harrier
+				{ 116, 180631, "pet2920" },                            -- Gorm Needler
+				{ 117, 186559, "pet3121" },                            -- Grappling Gauntlet
+				{ 118, 180633, "pet2918", [QUEST_EXTRA_ITTYPE] = 61697 }, -- Grubby
+				{ 119, 1111,   "pet" },                                --
+				{ 120, 1111,   "pet" },                                --
+				{ 121, 1111,   "pet" },                                --
+				{ 122, 1111,   "pet" },                                --
+				{ 123, 1111,   "pet" },                                --
+				{ 124, 1111,   "pet" },                                --
+				{ 125, 1111,   "pet" },                                --
+				{ 126, 1111,   "pet" },                                --
+				{ 127, 1111,   "pet" },                                --
+				{ 128, 1111,   "pet" },                                --
+				{ 129, 1111,   "pet" },                                --
+				{ 130, 1111,   "pet" },                                --
 			}
 		},
+		--[[
 		{ -- BFA
 			name = EXPANSION_NAME7,
 			[NORMAL_DIFF] = {
@@ -7954,6 +8029,8 @@ data["TOYS"]               = {
 				{ 212, 280821 },                                                                     -- Trail of Halazzi
 				{ 213, 280822 },                                                                     -- Nalorakk's Strength Charm
 				{ 214, 280823 },                                                                     -- Feathers of Akil'zon
+				{ 215, 288899,                           [ACH_EXTRA_ITTYPE] = 64464 },               -- Hexed Tiny Tome
+				{ 216, 288912,                           [ACH_EXTRA_ITTYPE] = 64465 },               -- Wood-Cursed Hearthstone
 				-- { 20,  250320 },                                      -- Lightgraft (unknown)
 			}
 		},

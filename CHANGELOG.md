@@ -1,7 +1,8 @@
 ﻿# Changelog
 
-## 9.23.4 -
+## 9.23.4 - December 4, 2026
 ### Added
+- Added Talebound mounts, pets and toys to Collections
 - Added December Trading Post items to Collections
 - Added Turbulent Timeways mount to Collections
 ### Changed

@@ -210,6 +210,7 @@ local PRICE_INFO = {
 	["engineeringMoxie"]           = { currencyID = 3259 }, -- Artisan Engineer's Moxie
 	["coiledFilament"]             = { currencyID = 3546 }, -- Coiled Filament
 	["corrosiveCoin"]              = { currencyID = 3448 }, -- Corrosive Coin
+	["boundSilver"]                = { currencyID = 3361 }, -- Bound Silver
 
 	-- others
 	["money"]                      = { func = C_CurrencyInfo.GetCoinTextureString },
