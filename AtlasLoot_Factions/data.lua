@@ -3062,7 +3062,7 @@ data["BFAFACTIONS"] = {
 				{ 18, 168534, }, -- Schematic: Ub3r-Module: Ub3r-Coil
 				{ 19, 168535, }, -- Schematic: Ub3r-Module: Scrap Cannon
 				{ 20, 169108, }, -- Rustbolt Banner
-				{ 22, "f2391rep7" },
+				{ 22, "f2391rep8" },
 				{ 23, 168368, }, -- Recipe: Famine Evaluator And Snack Table
 				{ 24, 168369, }, -- Recipe: Famine Evaluator And Snack Table
 				{ 25, 168493, }, -- Blueprint: Battle Box

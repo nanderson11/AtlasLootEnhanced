@@ -1,5 +1,9 @@
 ﻿# Changelog
 
+## 9.23.5 -
+### Fixed
+- Fixed Rustbolt Resistance exalted icon
+
 ## 9.23.4 - December 4, 2026
 ### Added
 - Added Talebound mounts, pets and toys to Collections
